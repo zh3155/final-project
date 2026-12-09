@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Custom Video Player</title>
+    <style>
+      svg {
+        display: block;
+      }
+      
+      polygon, circle {
+        fill: gray;
+      }
+
+      polygon:hover {
+        fill: green;
+      }
+
+      circle:hover {
+        fill: red;
+      }
+
+      polygon:active, circle:active {
+        opacity: 0.6;
+      }
+    </style>
+  </head>
+
+  <body>
+    <video src="library-mist.mp4" width="853" height="480" type="video/mp4" poster="library-mist.png">
+      <p>Your browser does not support web video but you can download the file <a href="library-mist.mp4">here</a>.</p>
+    </video>
+
+    <svg width="200" height="100">
+      <polygon points="0,0 75,50 0,100" />
+      <circle cx="150" cy="50" r="50" />
+    </svg>
+
+    <script>
+      let myVideo = document.querySelector('video');
+      let playBtn = document.querySelector('polygon');
+      let pauseBtn = document.querySelector('circle');
+
+      function playVideo() {
+        myVideo.play();
+      }
+
+      function pauseVideo() {
+        myVideo.pause();
+      }
+
+      playBtn.addEventListener('click', playVideo);
+      pauseBtn.addEventListener('click', pauseVideo);
+    </script>
+  </body>
+</html>
