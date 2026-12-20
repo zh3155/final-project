@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>game-designing</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="navs">
+        <nav><a href="#plan">GO TO BOTTOM</a></nav>
+        <nav><a href="./index.html">RETURN TO HOMEPAGE</a></nav>
+        <nav><a href="./game.html">GAMING RELATED WORK</a></nav>
+      </div>
+      <h1>Academic Work</h1>
+      <p>Here is a collection of my academic work, related to computer programming and Large Language Models.</p>
+    </header>
+    <main>
+      <h2>Class Projects</h2>
+      <div class="home-grid">
+        <p>In Introduction to Computer Science class, I built a simple chat system that allows users to create chat rooms on a local server and play simple games, such as guessing a random number.</p>
+        <img srcset="assets/chatsystem-2x.png 2x, assets/chatsystem.png 1x" src="assets/chatsystem.png" width=100% height=auto alt="image of my chat system">
+        <img srcset="assets/trajectory-2x.png 2x, assets/trajectory.png 1x" src="assets/trajectory.png" width=100% height=auto alt="image of predicted trajectories">
+        <p>In Urban Computing class, I, together with Ahmed Abu Eisa and Emma Zhang, trained a 2-layer GRU to predict the trajectories of pedestrians and vehicles, labeled each pedestrian-vehicle pair with different risk levels, and generated spatial conflict-density heatmaps accordingly. You can read <a href="assets/urban-computing.pdf">our paper</a> for more details.</p>
+      </div>
+      <h2>RAG-based Medical QA System</h2>
+      <p>During summer holiday in 2026, I attended a remote internship program launched by ByteDance, in which I developed a RAG-based Medical QA System. Specifically speaking, I built a vector database based on 10k journal articles in PubMed by preprocessing article text, generating dense embeddings with bge-base-en-v1.5 and storing vectors in chromadb for semantic retrieval. On top of that, I developed a Medical QA system using Retrieval-Augmented Generation, retrieving the top-30 relevant passages from the vector database, reranking these passages with bge-reranker-v2-m3 to select the top-8 relevant ones, and providing them as context to Llama3 for answer generation. In addition, I added a prompt-based LLM self-verification step to mitigate hallucinations.
+    <h2>Review about LLM Self-Reflection</h2>
+    <p>During summer holiday in 2026, I also reviewed recent research papers on LLM self-reflection and hallucination mitigation, focusing on self-verification, self-critique, self-correction, and iterative self-refinement. After synthesizing the papers, I developed a taxonomy of LLM self-reflection methods into prompt-based reflection, fine-tuned self-reflective models, and reflection with external resources, comparing their strengths and limitations and examined emerging directions such as external verification and prospective reflection. I incorporated all my ideas and findings into the review paper <a href="assets/llm-reflection.docx">Large Language Model Self-Reflection: Advances, Limitations and Future Directions</a>, which is published by the journal <i>Advances in Engineering Innovation</i>.
+
+    </main>
+    <footer>
+      <h2 id="plan">Academic Interest and Future Plan</h2>
+      <p>My current academic interest lies in the field of applied mathematics and algorithms. However, with the rapid advancement of Artificial Intelligence, I believe it is of vital importance to learn more about Machine Learning and the implementation of Large Language Model. I plan to shift my academic focus to these fields in the future.</p>
+    </footer>
+  <body>
+<html>

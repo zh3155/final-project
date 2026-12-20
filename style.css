@@ -1,0 +1,123 @@
+@font-face {
+    font-family: "AnotherFont";
+    src: url("fonts/FrederickatheGreat-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "MyHometownFont";
+    src: url("fonts/BubblegumSans-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(255,255,180);
+    max-width: 1000px;
+    margin: 10px auto;
+    padding: 0 10px;
+    line-height: 1.6;
+}
+h1 {
+    color: rgb(117, 25, 210);
+    text-align: center;
+    font-family: "AnotherFont", sans-serif;
+    font-weight:400;
+    font-size: 48px;
+}
+h2 {
+    color: blue;
+    font-family: Verdana;
+    font-weight:400;
+    font-size: 30px;
+}
+h3 {
+    color: green;
+    font-family: Arial;
+    font-weight:400;
+    font-size: 25px;
+}
+p,li {
+    font-family: "MyHometownFont";
+    font-weight:400;
+    font-size: 25px;
+}
+li{
+    color: green;
+}
+a{
+    font-family: "MyHometownFont";
+}
+a:link {
+  text-decoration: none;
+  font-size: 25px;
+  color: red;
+}
+
+a:visited {
+  text-decoration: none;
+  font-size: 25px;
+  color: purple;
+}
+
+a:hover {
+  text-decoration: underline;
+  font-size: 27px;
+  color: blue;
+}
+
+a:active {
+  text-decoration: underline;
+  font-size: 25px;
+  color: blue;
+}
+strong,i {
+  color: red;
+}
+video {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+#pvz {
+  color: green;
+  background: rgb(37, 16, 117);
+  font-family: "AnotherFont", sans-serif;
+  font-weight:400;
+  font-size: 35px;
+  text-align: center;
+}
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 10px;
+    align-items: center;
+}
+.home-grid img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.navs{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.darkmode{
+    background-color: black;
+    color: white;
+}
+@media (max-width: 768px) {
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+    .navs{
+        flex-direction: column;
+    }
+}

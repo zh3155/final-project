@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>game-playing</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+	body {
+          background-image: url("assets/pvz3.jpg");
+	  height: 500px; 
+  	  background-position: center; 
+  	  background-repeat: no-repeat; 
+          background-size: cover;
+	}
+	p {
+          background: rgb(75, 171, 51);
+  	  border: 2px solid black;
+	}
+	h1 {
+	  border: 2px solid black;
+	  background: yellow;
+	}
+	h2 {
+	  border: 2px solid black;
+	  background: yellow;
+	}
+        button{
+          font-size: 30px;
+          background-color: yellow;
+        }
+        .btn{
+          display: flex;
+          justify-content: space-evenly;
+          align-items: center;
+        }    
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navs">
+        <nav><b><a href="#future">GO TO BOTTOM</a></b></nav>
+        <nav><b><a href="./index.html">RETURN TO HOMEPAGE</a></b></nav>
+        <nav><b><a href="./academic.html">ACADEMIC WORK</a></b></nav>
+      </div>
+      <h1>All about my Game-Playing</h1>
+      <p>Gaming is one of my greatest hobbies. Beyond simply playing games, I always try to explore the logic and creativity behind them, inspecting their details from different perspectives like a multimodal rhetorical analysis. In my opinion, each meticulously designed game is a piece of artwork that conveys the authors' aesthetic perception and philosophy of life. The following section lists three of my favorite games, attached with my personal insight and analysis.</p>
+    </header>
+    <main>
+      <h2 id="pvz"><b>Plants Vs Zombies</b></h2>
+      <p>Plants Vs Zombies, or PVZ in short, is one of my favorite games. As a popular tower defense game and arguably the most classic one, there are countless interesting little tricks and mechanisms hidden behind its seemingly simple structure. In fact, one of my greatest hobbies is to discover these tricks and mechanisms in order to create puzzles in the "I'm Zombie" mode and to solve puzzles created by others. Over the past five years, I have made over 20 puzzles and solved more than 100 puzzles. For instance, the following video demonstrates one of the best puzzles I've ever made.</p>
+      <video width="100"% controls preload="metadata"><source src="assets/Pvz.mp4" type="video/mp4">Your browser doesn't support the video element.</video>
+      <p>If you wonder how this work and are eager to learn more about it, you can subscribe <a href="https://space.bilibili.com/546078169">my Bilibili account</a> for more information. As an amateur video creator, I publish gaming videos on Bilibili every month, most of which are about PVZ, and has hitherto gained over 2k followers.</p>
+      <p>You can also subscribe <a href="https://space.bilibili.com/2198423">@Winkle雪线</a> for more information, as he is the creator of the tool we use to create and solve IZ puzzles.
+      <h2>Japanese Mahjong</h2>
+      <p>Japanese Mahjong is another game I enjoy playing very much. The rules of Japanese Mahjong may seem simple: you win the game if you assemble specific combinations of Mahjong tiles. The apparent simplicity, however, conceals the fact that the game is a complex and precisely structured system. The intricate yet meticulously designed mechanics to calculate the score of each game requires a high level of mathematical computation, the limited variety of Mahjong tiles and myriads of possible combinations create a sense of both certainty and flexibility, and the existence of other players introduces another layer of complexity and unpredictability. The game strikes an incredible balance between certainty and uncertainty, as well as luck and skills, serving as a paradigmatic model to practice mathematical intuition for probability and construct game theory models.
+      <img srcset="assets/Japanese-Mahjong-2x.png 2x, assets/Japanese-Mahjong.png 1x" src="assets/japanese-mahjong.png" alt="Japanese Mahjong" width=100% height=auto>
+      <h2>Outer Wilds</h2>
+      <p>This part is adapted from my essay <a href="assets/ow-analysis.pdf">Multimodal Rhetorical analysis of Outer Wilds</a>.</p>
+      <p>Utilizing curiosity-driven storytelling strategy, Outer Wilds is arguably the most successful game in terms of embedding its story and background into game playing. It tells a story about a Hearthian astronaut who explores each planet in the planetary system, solve the mysteries hidden in the ruins left by the Nomai species, and ultimately, reveal the truth of the universe. To be more precise, the story is done, rather than told, by the player who controls the Hearthian astronaut to discover all the mysteries. In Outer Wilds, curiosity drives the player to develop the story, and the story helps convey the central message of the game, which in turn persuades and teaches that the player should always be brave to explore the world and never lose curiosity, no matter in the fictional world in games or in the real world.</p>
+      <img srcset="assets/ow-2x.png 2x, assets/ow.png 1x" src="assets/ow.png" alt="Outer Wilds" width=100% height=auto>
+    <h2>My Current Game-designing Project</h2>
+    <p>In addition to game playing and game analysis, I am also fascinated by game design and game development. I started designing various types of games at a very early age, ranging from creating a new set of rules in poker and chess games to designing complex board games. Later, I came into contact with computer programming and began to use different tools, such as Scratch, Python and simple game engines, to make games. <strong>Here is a simplified demo version of a dice game I made two years ago</strong>.</p>
+    <h3 id="score">Your score: 0</h3>
+    <h3 id="round">Round: 0</h3>
+    <p id="msg" style="text-align: center;font-size: 30px;">Click roll dice to start the game. Click play again to reset the game.</p>
+    <div class="btn">
+      <button id="b1">Roll dice</button>
+      <button id="b2">Accept result</button>
+      <button id="b3">Chance: sum up</button>
+      <button id="b4">Play again</button>
+    </div>
+    <p>Recently, I am working on a card game designing project with some of my friends from Suzhou and Shanghai. The game is inspired from two famous card games called <a href="https://www.sanguosha.com/">Sanguosha</a> and <a href="https://en.wikipedia.org/wiki/Slay_the_Spire">Slay the Spire</a>. Basically, in the game, players draw cards from the decker and use the cards to attack other players or defend for themselves. We designed a unique mechanic of how different cards are processed and how the order of card usage will greatly influence the result. The game was initially played using handmade cards, as you can see in <a href="https://www.bilibili.com/video/BV1dF411W7Vr">my friend's video</a>. Later, we planned to make an online version of the game, including both PVP and PVE modes, and I am in charge of the PVE part. I plan to integrate roguelike elements into the game, similar to what Slay the Spire has done, but in a more innovative manner. </p>
+    <img srcset="assets/game-project-2x.png 2x, assets/game-project.png 1x" src="assets/game-project.png" alt="Game demo" width=100% height=auto>
+    </main>
+    <footer>
+      <h2 id="future">My Future Plan</h2>
+      <p>To be frank, due to our lack of experience and scarcity of technical skills, our game project is far from mature. Therefore, in the future, we will keep polishing up our work and improving our skills. For instance, I plan to learn how to use game engines such as UE5 and Unity so that I can gather more hands-on experience and gain more insight into game design and game development.
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
